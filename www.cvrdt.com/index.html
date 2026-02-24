@@ -1,0 +1,38 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>我的小游戏</title>
+<style>
+body{
+  background:#111;
+  display:grid;
+  place-items:center;
+  height:100vh;
+  margin:0;
+}
+#box{
+  width:300px;
+  height:300px;
+  background:crimson;
+  border-radius:20px;
+  cursor:pointer;
+  transition:0.2s;
+}
+#box:active{
+  transform:scale(0.95);
+}
+</style>
+</head>
+<body>
+<div id="box"></div>
+<script>
+let b = document.getElementById('box');
+let colors = ['crimson','dodgerblue','gold','lime','magenta','orange','purple'];
+b.onclick = () => {
+  let c = colors[Math.floor(Math.random()*colors.length)];
+  b.style.background = c;
+};
+</script>
+</body>
+</html>
